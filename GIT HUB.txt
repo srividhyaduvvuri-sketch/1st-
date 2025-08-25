@@ -1,4 +1,4 @@
-                                                                  DEVOPS
+HI , I AM SRIVIDHYA DUVVURI , BSC AIR, AND I LEARNT ,HOW TO CREATE A REPORTIRY IN GITHUB                                                                  DEVOPS
 
 
 DEVOPS= DEVELOPMENT + OPERATIONS
@@ -49,3 +49,4 @@ GitHub = Online platform to store Git projects .
 
 
  
+
