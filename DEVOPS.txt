@@ -1,0 +1,51 @@
+                                                                  DEVOPS
+
+
+DEVOPS= DEVELOPMENT + OPERATIONS
+
+
+Its a culture + set of practices + tools that help:
+Developers (who writes the code)
+Operations (who deploy/manage system)
+WORK TOGETHER, INSTEND OF WORKING IN SILOS.
+
+REAL TIME  EXAMPLE :
+ 
+Imagine you're building a mobile app like "Swiggy".
+The developer writes code to add "Track My Order" feature.
+Without DevOps: Developer gives code to Ops team > they manually deploy > bugs happen > delays.
+With DevOps: Code is automatically tested and developed > customers get updated faster and safely.
+
+DevOps helps you:
+
+Release features faster (like adding new payment methods in Zomato)
+Fix bugs quickly (like fixing login issue in IRCTC)
+Automate repetitive tasks ( like server restart , database backups)
+
+DevOps life cycle in 8 phases:
+
+Plan          -    Define what to build
+Develop   -    Write the code
+Build         -    Compile code into deployable format
+Test            -    
+Release     -   Approve the build for deployment
+Deploy      -   Push app to servers or app store
+Operate   -   Keep app running , fix any issues
+Monitor  -    Analyze performance and feedback
+
+Git hub basics:
+
+what is Git & GitHub?
+Git =  Version control system (local)
+GitHub = Online platform to store Git projects .
+
+
+
+
+
+
+
+
+
+
+ 
